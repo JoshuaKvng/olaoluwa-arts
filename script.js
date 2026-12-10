@@ -77,6 +77,7 @@ render();
 document.querySelectorAll('.fbtn').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.fbtn').forEach(x => x.classList.toggle('on', x === b));
   const f = b.dataset.f;
+  document.querySelectorAll('.tile').forEach(t => t.classList.toggle('hide', f !== 'all' && t.dataset.cat !== f));
 }));
 
 const lb = document.getElementById('lb');
